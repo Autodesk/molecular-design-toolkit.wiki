@@ -13,6 +13,7 @@ THIS IS AN INCOMPLETE WORK IN PROGRESS
   * [Physical units](#physical-units)
   * [Numbers and quantities](#numbers-and-quantities)
   * [Data tables](#data-tables)
+  * [References](#references)
 - [Extensibility](#extensibility)
 - [Design decisions and alternatives](#design-decisions-and-alternatives)
   * [How do we reference other objects?](#how-do-we-reference-other-objects)
@@ -25,8 +26,9 @@ THIS IS AN INCOMPLETE WORK IN PROGRESS
 
 1. Facilitate interchange between most computational chemistry/materials programs
 1. Store data in an unambiguous, easy-to-parse format
-1. Store data in a human-readable and -editable form
+1. Offer human-readable and -writable syntax
 1. Support flexible, self-describing, hierarchical storage
+1. Encourage rigorous data provenance tracking
 
 ## Technical Specifications
 
@@ -98,6 +100,11 @@ Note that javascript only has one numeric data type (all numbers are floating po
 
 ### Data tables
 TBD (see `design decisions` below)
+
+### References
+The format will use require intramolecular references (for instance, a bond will need to reference 2 atoms); as well as external references (`Provenance` objects should be able to reference both external URLs and filesystem paths)
+
+Format/data structure is TBD (see `design decisions` below)
 
 
 ## Extensibility
