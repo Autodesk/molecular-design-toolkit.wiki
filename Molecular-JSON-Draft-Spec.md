@@ -27,7 +27,7 @@ THIS IS AN INCOMPLETE WORK IN PROGRESS
 1. Facilitate interchange between most computational chemistry/materials programs
 1. Store data in an unambiguous, easy-to-parse format
 1. Offer human-readable and -writable syntax
-1. Support flexible, self-describing, hierarchical storage
+1. Support extensible, self-describing, hierarchical storage with internal and external references
 1. Encourage rigorous data provenance tracking
 
 ## Technical Specifications
