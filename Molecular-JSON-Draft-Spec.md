@@ -26,6 +26,13 @@ It is designed specifically to support common input and output for these applica
 - Informatics (OpenBabel, RDKit, OEChem, etc.)
 - Visualization (VMD, Chimera, etc.)
 
+## JSON and HDF5
+
+The object specifications in this document are tailored to JSON, but can be easily stored in an HDF5 file as well. HDF5 is, like JSON, hierarchical and self-describing. Unlike JSON, HDF5 is binary and requires custom libraries to read, but has far better performance and storage characteristics for numerical data.
+
+We will provide tools to easily interconvert files between JSON and HDF5. Applications that support this format should *always* provide JSON support; ones that require high performance should also support the HDF5 variant.
+
+
 ## Data types
 
 Note that this specification is intended to produce JSON files that are human-readable (and, to an extent, human-writable) ... especially by humans that have **not** read this specification.
@@ -117,7 +124,7 @@ Possible answers:
 1. Single global topology with all possible states (i.e., all possible bonds, all possible residues), states can include flags to turn elements on/off (NP-complete in some cases)
 
 ### How do we store large lists of objects (such as lists of atoms or bonds?)
-1. As a table of values
+1. As a table of values (these values do very well in HDF5 as well)
 1. As a set of arrays
 1. As a list of objects
 
@@ -129,10 +136,19 @@ Examples:
         entries=[
           ['CA', 6, 12.0, 0, [0.214,12.124,1.12], [0,0,0]],
           ['N', 7, 14.20, 0, [0.214,12.124,1.12], [0,0,0]],
-          ...
-}
+          ...}
 
-// 2) Storing the fieldnames for each atom: readable, but makes the file huge
+// 2) Storing fields as arrays: much more compact, but harder to read and edit
+{num_atoms=1234,
+ atoms={names:['CA','CB','OP' ...],
+        atomic_numbers:[6,6,8, ...],
+        masses:{val:[12.0, 12.0, 16.12, ...], units:amu},
+        residue_indices:[0,0,0,1,1, ...],
+        positions:{val:[[0.214,12.124,1.12], [0.214,12.124,1.12], ...], units:angstrom},
+        momenta:{val:[[0,0,0], [1,2,3], ...], units:angstrom*amu*fs^-1}
+        }
+
+// 3) Storing the fieldnames for each atom: readable, but makes the file huge
 {atoms=[
   {name:'CA', atnum:6, residue_index:0,
    mass:{value:12.00, units:'Daltons'},
@@ -147,14 +163,4 @@ Examples:
   ...
   }]
 }
-
-// 3) Storing fields as arrays: much more compact, but harder to read and edit
-{num_atoms=1234,
- atoms={names:['CA','CB','OP' ...],
-        atomic_numbers:[6,6,8, ...],
-        masses:{val:[12.0, 12.0, 16.12, ...], units:amu},
-        residue_indices:[0,0,0,1,1, ...],
-        positions:{val:[[0.214,12.124,1.12], [0.214,12.124,1.12], ...], units:angstrom},
-        momenta:{val:[[0,0,0], [1,2,3], ...], units:angstrom*amu*fs^-1},
- }
 ```
