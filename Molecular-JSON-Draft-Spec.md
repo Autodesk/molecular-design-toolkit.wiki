@@ -28,9 +28,9 @@ It is designed specifically to support common input and output for these applica
 
 ## JSON and HDF5
 
-The object specifications in this document are tailored to JSON, but can be easily stored in an HDF5 file as well. HDF5 is, like JSON, hierarchical and self-describing. Unlike JSON, HDF5 is binary and requires custom libraries to read, but has far better performance and storage characteristics for numerical data.
+The object specifications in this document are tailored to JSON, but can be easily stored in an HDF5 file as well. HDF5 is, like JSON, hierarchical and self-describing. These similarities make it easy to perform 1-to-1 transformations between well-formed JSON and a corresponding HDF5 representation.
 
-We will provide tools to easily interconvert files between JSON and HDF5. Applications that support this format should *always* provide JSON support; ones that require high performance should also support the HDF5 variant.
+Unlike JSON, HDF5 is binary and requires custom libraries to read, but has far better performance and storage characteristics for numerical data. We will provide tools to easily interconvert files between JSON and HDF5. Applications that support this format should *always* provide JSON support; ones that require high performance should also support the HDF5 variant.
 
 
 ## Data types
