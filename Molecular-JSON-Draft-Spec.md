@@ -21,6 +21,7 @@ The file format is designed specifically to facilitate interchange between molec
 It is designed specifically to support common input and output for these applications:
 
 - Molecular dynamics: both simulation (OpenMM, DESMOND, etc.) and analysis (MDTraj, PyTraj, etc.)
+- Coarse grained simulations: (MARTINI, etc.)
 - Quantum chemistry (PySCF, Psi4, NWChem, etc.)
 - Docking (UCSF-, Auto-, GLIDE, etc.)
 - Informatics (OpenBabel, RDKit, OEChem, etc.)
