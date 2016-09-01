@@ -16,9 +16,7 @@ THIS IS AN INCOMPLETE WORK IN PROGRESS!
 
 ## Scope
 
-The file format is designed specifically to facilitate interchange between molecular software packages. 
-
-It is designed specifically to support common input and output for these applications:
+The file format is designed specifically to support common input and output for these applications:
 
 - Molecular dynamics: both simulation (OpenMM, DESMOND, etc.) and analysis (MDTraj, PyTraj, etc.)
 - Coarse grained simulations: (MARTINI, rigid body MD, etc.)
