@@ -1,4 +1,4 @@
-THIS IS AN INCOMPLETE WORK IN PROGRESS
+WARNING: WIP
 
 - [Aims](#aims)
 - [Technical Specifications](#technical-specifications)
