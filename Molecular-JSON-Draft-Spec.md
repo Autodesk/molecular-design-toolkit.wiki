@@ -41,9 +41,10 @@ THIS IS AN INCOMPLETE WORK IN PROGRESS
 
 The file format is designed specifically to support common input and output for these applications:
 
-- Molecular dynamics: both simulation (OpenMM, DESMOND, etc.) and analysis (MDTraj, PyTraj, etc.)
-- Coarse grained simulations: (MARTINI, rigid body MD, etc.)
-- Quantum chemistry (PySCF, Psi4, NWChem, etc.)
+- Molecular dynamics: simulation (OpenMM, DESMOND, etc.) and analysis packages (MDTraj, PyTraj, etc.)
+- Excited state dynamics: Surface hopping, AIMS, MCTDH, etc.
+- Coarse grained simulations: MARTINI, rigid body MD, etc.
+- Quantum chemistry (PySCF, Psi4, NWChem, GAMESS, etc.)
 - Docking (UCSF-, Auto-, GLIDE, etc.)
 - Informatics (OpenBabel, RDKit, OEChem, etc.)
 - Visualization (VMD, Chimera, etc.)
