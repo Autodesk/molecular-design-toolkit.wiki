@@ -9,7 +9,8 @@ THIS IS AN INCOMPLETE WORK IN PROGRESS!
 
 ## Technical Specifications
 
-- **Format:**[JSON](https://en.wikipedia.org/wiki/JSON) (with 1-to-1 conversion to/from HDF5?)
+- **Text format:** [JSON](https://en.wikipedia.org/wiki/JSON)
+- **High-performance format:** [HDF5](https://www.hdfgroup.org/HDF5/)
 - **Encoding**: UTF-8 (the JSON standard)
 - **File size limits**: ???
 
