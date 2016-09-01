@@ -1,4 +1,25 @@
-THIS IS AN INCOMPLETE WORK IN PROGRESS!
+THIS IS AN INCOMPLETE WORK IN PROGRESS
+
+- [Aims](#aims)
+- [Technical Specifications](#technical-specifications)
+- [Scope](#scope)
+- [JSON and HDF5](#json-and-hdf5)
+- [Data types](#data-types)
+  * [Molecule](#molecule)
+  * [Provenance](#provenance)
+  * [Topology](#topology)
+  * [State](#state)
+  * [Forcefield](#forcefield)
+  * [Physical units](#physical-units)
+  * [Numbers and quantities](#numbers-and-quantities)
+  * [Data tables](#data-tables)
+- [Extensibility](#extensibility)
+- [Design decisions and alternatives](#design-decisions-and-alternatives)
+  * [How do we reference other objects?](#how-do-we-reference-other-objects)
+  * [How do we uniquely specify physical units?](#how-do-we-uniquely-specify-physical-units)
+  * [How to specify compound units?](#how-to-specify-compound-units)
+  * [How do we represent time-dependent topology? (grand canonical, ReaxFF, etc.)](#how-do-we-represent-time-dependent-topology-grand-canonical-reaxff-etc)
+  * [How do we store large lists of objects (such as lists of atoms or bonds?)](#how-do-we-store-large-lists-of-objects-such-as-lists-of-atoms-or-bonds)
 
 ## Aims
 
