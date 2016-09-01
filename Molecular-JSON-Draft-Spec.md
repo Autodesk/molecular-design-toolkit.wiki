@@ -155,4 +155,5 @@ Examples:
         residue_indices:[0,0,0,1,1, ...],
         positions:{val:[[0.214,12.124,1.12], [0.214,12.124,1.12], ...], units:angstrom},
         momenta:{val:[[0,0,0], [1,2,3], ...], units:angstrom*amu*fs^-1},
- }```
+ }
+```
