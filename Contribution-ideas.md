@@ -1,6 +1,6 @@
-After a few requests, this page was created to give folks some entrypoints into the MDT source code.
+After a few requests, this page was created to provide some entrypoints into the MDT source code.
 
-If you're interested in diving into the code, this a very incomplete wishlist of ideas to get started. NOTE: this is not complete, even from our perspective, and we're always happy to discuss other ideas - especially if MDT can be enhanced to help with your own interests. Drop us a line: moleculardesigntoolkit@autodesk.com
+If you're interested in diving into the code, this a very incomplete wishlist of small-to-medium-sized projects to help get you situated. NOTE: this is not complete, even from our perspective, and we're always happy to discuss other ideas - especially if MDT can be enhanced to help with your own interests. Drop us a line: moleculardesigntoolkit@autodesk.com
 
 # Science
 
