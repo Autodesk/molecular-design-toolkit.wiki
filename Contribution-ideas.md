@@ -29,8 +29,12 @@ If you're interested in diving into the code, this a very incomplete wishlist of
 1. **Making sure the methods work** - MDT has unit- and end-to-end-testing for much of its functionality, but we need tests to make sure external methods are integrated and working correctly. This means testing whether an RHF/STO-3G calculation returns the "right" result and whether our ForceField packages all return the same energy for a given forcefield and geometry.
 
 # Integrations
-These are methods and pieces of software that should probably be pulled in from a mature package, rather than re-implementing them. This will likely involve:
- - constructing dockerfiles (see [DockerMake file](docker_images/DockerMake.yml))
+These are methods and pieces of software that should probably be pulled in from a mature package, rather than re-implementing them. It's a high priority for us to make integrating new software as simple as possible, but for now it's somewhat involved. Most integrations will require:
+
+  - constructing docker images that contain the new software (see [DockerMake file](https://github.com/Autodesk/molecular-design-toolkit/blob/master/docker_images/DockerMake.yml))
+  - Writing interfaces that run jobs using the `run_job()` function in [compute/compute.py](https://github.com/Autodesk/molecular-design-toolkit/blob/master/moldesign/compute/compute.py)
+
+Integrating new computation methods will always be a big focus:
 
 1. **QM laundry list**: semiempirical methods; support density fitting; allow users to create and configure hybrid density functionals; MCSCF with gradients; coupled cluster methods
  - [models/pyscf.py](https://github.com/Autodesk/molecular-design-toolkit/blob/master/moldesign/models/pyscf.py) - PySCF interface (note: this interface is a mess and needs refactoring, which would be another very helpful contribution)
